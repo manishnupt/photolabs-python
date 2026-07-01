@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+insightface
+onnxruntime
+numpy
+boto3
+pillow
+scipy
+python-dotenv
+httpx
